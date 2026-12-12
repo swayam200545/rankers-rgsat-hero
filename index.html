@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RANKERS — RGSAT Hero Section</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- 1. Sticky Navbar -->
+    <header class="navbar">
+      <div class="container nav-wrapper">
+        <a href="#rgsat" class="logo">
+          <span class="logo-badge">R</span>
+          <span>RANKERS</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#rgsat">RGSAT</a>
+          <a href="#courses">Courses</a>
+          <a href="#features">Features</a>
+          <a href="#rgsat" class="nav-cta js-open-modal">Apply Now</a>
+        </nav>
+
+        <button
+          type="button"
+          id="menu-btn"
+          class="menu-btn"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu hidden">
+        <a href="#rgsat">RGSAT</a>
+        <a href="#courses">Courses</a>
+        <a href="#features">Features</a>
+        <button type="button" class="btn btn-primary js-open-modal">Apply Now</button>
+      </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <main>
+      <section id="rgsat" class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero-badge">RGSAT 2026 • Official Launch Assessment</span>
+
+            <h1 class="hero-title">
+              Test Your Rank &amp; Win Up to
+              <span class="highlight">100% Scholarship</span> with RANKERS
+            </h1>
+
+            <p class="hero-desc">
+              Prepare smarter with one platform for global &amp; national exams. Explore
+              <strong id="selected-track">JEE</strong>, earn merit scholarships through RGSAT,
+              and track your All-India readiness before launch.
+            </p>
+
+            <!-- Various Courses Pills -->
+            <div id="courses" class="course-pills" role="group" aria-label="Available Exam Courses">
+              <button type="button" class="pill active" data-course="JEE">JEE</button>
+              <button type="button" class="pill" data-course="NEET">NEET</button>
+              <button type="button" class="pill" data-course="UPSC">UPSC</button>
+              <button type="button" class="pill" data-course="Digital SAT">Digital SAT</button>
+              <button type="button" class="pill" data-course="GRE">GRE</button>
+              <button type="button" class="pill" data-course="IELTS">IELTS</button>
+              <span class="pill pill-more">and 20+ more</span>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary js-open-modal">
+                Register for RGSAT Free →
+              </button>
+              <a href="#features" class="btn btn-outline">Explore Benefits</a>
+            </div>
+          </div>
+
+          <!-- Official Launch Countdown Banner -->
+          <div class="launch-banner" aria-label="Official launch countdown">
+            <div class="launch-info">
+              <h2>Official launch countdown</h2>
+              <p>June 14, 2027 at 11:53 AM IST</p>
+            </div>
+
+            <div class="countdown-boxes">
+              <div class="time-box">
+                <strong id="cd-days">000</strong>
+                <span>Days</span>
+              </div>
+              <div class="time-box">
+                <strong id="cd-hours">00</strong>
+                <span>Hours</span>
+              </div>
+              <div class="time-box">
+                <strong id="cd-mins">00</strong>
+                <span>Mins</span>
+              </div>
+              <div class="time-box">
+                <strong id="cd-secs">00</strong>
+                <span>Secs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Three Feature Cards -->
+          <div id="features" class="features-grid">
+            <article class="feature-card">
+              <div class="card-icon amber">🏆</div>
+              <h3>Up to 100% Scholarship</h3>
+              <p>
+                Top performers in RGSAT earn direct fee waivers and early-bird grants across all
+                Rankers launch batches.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="card-icon indigo">📊</div>
+              <h3>All-India Rank &amp; Insights</h3>
+              <p>
+                Get an instant percentile scorecard showing subject accuracy, speed, and key areas
+                to improve.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="card-icon green">🎯</div>
+              <h3>1-on-1 Expert Mentorship</h3>
+              <p>
+                Review your test report with experienced faculty and build a tailored roadmap for
+                your target exam.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 3. Registration Modal -->
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-box">
+        <button type="button" id="close-modal" class="close-btn" aria-label="Close">✕</button>
+        <h2 id="modal-title">Register for RGSAT 2026</h2>
+        <p class="modal-sub">Selected Course: <strong id="modal-track">JEE</strong></p>
+
+        <form id="register-form">
+          <input type="text" id="student-name" placeholder="Your Full Name" required />
+          <input type="email" id="student-email" placeholder="Your Email Address" required />
+          <button type="submit" class="btn btn-primary full-width">Confirm Free Slot</button>
+        </form>
+
+        <p id="form-success" class="success-msg hidden"></p>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
